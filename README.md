@@ -10,6 +10,7 @@ The results go to the `ua-tts-bench` dataset on Hugging Face. The [`ua-tts-arena
 | --------- | ------------------------------- | ----------------- |
 | holos     | `scripts/evaluate_holos.py`     | `holos-tts==0.4`  |
 | omnivoice | `scripts/evaluate_omnivoice.py` | `omnivoice==0.2.1` |
+| voxcpm2   | `scripts/evaluate_voxcpm.py`    | `voxcpm==2.0.3`    |
 
 ## Folder layout
 
